@@ -9,7 +9,7 @@
 | Путь (RU) | Путь (EN) | Описание |
 | :--- | :--- | :--- |
 | [`sql_cheat_sheet.ru.md`](sql_cheat_sheet.ru.md) | [`sql_cheat_sheet.md`](sql_cheat_sheet.md) | Практические SQL-паттерны для QA: фильтрация, `NULL`/`COALESCE`, поиск битых связей через `JOIN`, дублей через `GROUP BY ... HAVING`, расхождений сумм и безопасные `UPDATE` |
-| [`data_validation_cars/`](data_validation_cars/) | [`data_validation_cars/`](data_validation_cars/) | Практический кейс (`customers`, `cars`, `orders`, `payments`): схема таблиц (`schema.sql`), тестовые данные с 8 заложенными аномалиями (`seed.sql`), проверочные и аналитические запросы (`validation_queries.sql`) и описание ([`README.ru.md`](data-validation-cars/README.ru.md) / [`README.md`](data-validation-cars/README.md)) |
+| [`data_validation_cars/`](data_validation_cars/) | [`data_validation_cars/`](data_validation_cars/) | Практический кейс (`customers`, `cars`, `orders`, `payments`): схема таблиц (`schema.sql`), тестовые данные с 8 заложенными аномалиями (`seed.sql`), проверочные и аналитические запросы (`validation_queries.sql`) и описание ([`README.ru.md`](data_validation_cars/README.ru.md) / [`README.md`](data_validation_cars/README.md)) |
 
 ## Какие QA-задачи отрабатываются
 - **Целостность связей («осиротевшие» записи):** поиск заказов без покупателя (`LEFT JOIN ... WHERE id IS NULL`) и заказов в статусе `paid` без успешного платежа.
